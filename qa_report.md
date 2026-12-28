@@ -1,7 +1,7 @@
 # SMS localisation QA report
 
 - Checker version: 1.0
-- Run at: 2026-12-28T22:00:27
+- Run at: 2026-12-28T22:12:56
 - Language: hi (Devanagari)
 - Source: `source/sms_templates_en_fixed.csv` (41 templates)
 - Glossary: `glossary_filled.csv` (31 terms)

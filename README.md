@@ -12,6 +12,7 @@
   6. [qa_report.md](qa_report.md) — Unedited `tools/check_sms.py` output (`RESULT PASS`, 41/41 pass)
   7. [review_sheet.csv](review_sheet.csv) — Full 41-row error classification + 12 high-priority independent back-translations
   8. [SUMMARY.md](SUMMARY.md) — Error breakdown, worst AI errors, prompt improvements, and checker recommendation
+  9. [reader_test.md](reader_test.md) — 15 blind back-translations + 5-person anonymous phone reader test results (10 messages) & before/after log
 
 ---
 
