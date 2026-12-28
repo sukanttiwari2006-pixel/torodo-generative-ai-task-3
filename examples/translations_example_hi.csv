@@ -1,0 +1,3 @@
+template_id,mt_raw,final,notes
+EX-01,Jalrekha: {ghat} से {time} बजे की नौका भारी बारिश की वजह से {minutes} मिनट लेट है।,Jalrekha: भारी बारिश के कारण {ghat} से {time} की फेरी {minutes} मिनट देर से चलेगी।,MT used the word for a small boat and the English word 'late'. Changed to glossary terms.
+EX-02,Jalrekha: होल्ड {hold_code} का भुगतान किया गया है। कृपया {time} से पहले घाट पर यह एसएमएस दिखाएं।,Jalrekha: होल्ड {hold_code} का भुगतान हो गया है। {time} से पहले जेटी पर यह SMS दिखाएँ।,MT changed jetty to ghat (wrong place) and wrote SMS in Devanagari. Fixed both.

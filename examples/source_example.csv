@@ -1,0 +1,3 @@
+template_id,category,priority,text_en,note
+EX-01,delay,high,Jalrekha: The {time} ferry from {ghat} is delayed by {minutes} min because of heavy rain.,
+EX-02,hold,normal,Jalrekha: Hold {hold_code} is paid. Show this SMS at the jetty before {time}.,

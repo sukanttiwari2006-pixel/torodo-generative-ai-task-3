@@ -1,0 +1,42 @@
+template_id,mt_error_category,severity,what_you_changed,back_translation,meaning_match
+DLY-01,style,minor,Replaced formal 'प्रतीक्षा' with everyday Hindi 'इंतज़ार'.,Jalrekha: The {time} ferry from {ghat} on {route_code} is delayed by {minutes} minutes due to fog. Sorry for the wait.,yes
+DLY-02,terminology,minor,Replaced English loanword 'लेट' with Hindi 'देर से' and smoothed 'कोहरा चेतावनी' to 'कोहरे की चेतावनी'.,Jalrekha: Fog warning. All ferries before {time} on {date} may run up to {minutes} minutes late. Allow a little extra time.,yes
+DLY-03,style,minor,Replaced formal 'रवाना होगी' with everyday ghat wording 'छूटेगी'.,Jalrekha: {vessel} is running late. The {time} ferry from {ghat} will now depart at {new_time}.,yes
+DLY-04,accuracy,major,Restored missing 'back on time' sense ('फिर से समय पर') and simplified formal 'संभावित प्रस्थान' to 'छूटने का समय'.,,
+DLY-05,none,none,No changes needed; AI draft was accurate and natural.,Jalrekha: Heavy rain. Ferries from {ghat} today may run up to {minutes} minutes late.,yes
+SUS-01,length,major,"Removed leaked input metadata prefix ('SUS-01 | suspension | high | ') that broke brand-first rule and exceeded 2-part SMS budget (137 units); simplified formal wording.","Jalrekha: Due to dredging work, ferries on {route_code} will remain suspended on {date}. Please take another route.",yes
+SUS-02,none,none,No changes needed; AI draft was accurate and followed glossary.,Jalrekha: The {time} ferry from {ghat} is cancelled today. Your ticket is valid on the next ferry.,yes
+SUS-03,style,minor,Replaced abrupt 'खेद है' with polite everyday apology 'माफ़ कीजिए'.,Jalrekha: The {time} {route_code} ferry from {ghat} is cancelled. Please take the next ferry. Sorry.,yes
+SUS-04,accuracy,major,Changed ambiguous 'रुक जाएंगी' (may pause) to clear 'बंद हो जाएँगी' (service stops for the day) and tightened closing action.,"Jalrekha: Due to crowd control at the fair, ferries from {ghat} will stop at {time} today. Make your return earlier.",yes
+SUS-05,none,none,No changes needed; AI draft was clear and polite.,,
+RST-01,none,none,No changes needed; AI draft was accurate and natural.,Jalrekha: Water is low at {ghat}. Two-wheelers will not be carried on {route_code} until {date}.,yes
+RST-02,fluency,minor,Rewrote choppy literal MT fragments into two complete natural Hindi sentences.,,
+RST-03,none,none,No changes needed; AI draft was concise and used 'जेटी'.,,
+HLD-01,terminology,major,Replaced misleading 'आरक्षित' (implies paid/confirmed reservation) with glossary term 'होल्ड' and simplified 'यात्री/यात्रियों'.,Jalrekha: Seats are on hold. The code for {count} passenger(s) on the {time} ferry from {ghat} is {hold_code}. Pay in 30 minutes.,yes
+HLD-02,style,minor,Replaced formal 'समाप्त' with everyday Hindi 'खत्म'.,Jalrekha: Your hold {hold_code} is expiring in 10 minutes. Pay at the ticket counter or via UPI to keep the seats.,yes
+HLD-03,accuracy,critical,"Fixed opposite-meaning mistranslation: 'सीटें जारी कर दी गई हैं' meant 'seats have been issued' instead of 'released'; changed to 'सीटें खाली कर दी गई हैं' and simplified 'समाप्त'.",,
+HLD-04,none,none,No changes needed; AI draft was accurate and matched glossary.,,
+HLD-05,fluency,major,Replaced unnatural literal calque 'अगली फेरी आज़माएं' ('test/experiment with') with 'अगली फेरी देखें' and formal 'क्षमा करें' with 'माफ़ कीजिए'.,,
+PAS-01,style,major,Replaced bureaucratic 'समाप्त/नवीनीकृत करें' with everyday Hindi 'खत्म/रिन्यू कराएँ'.,,
+PAS-02,style,major,Replaced bureaucratic 'नवीनीकृत' with 'रिन्यू हो गया है' and shortened 'भुगतान की गई राशि'.,,
+PAS-03,style,minor,Replaced formal 'आवश्यक' with everyday Hindi 'ज़रूरी'.,,
+PAS-04,none,none,No changes needed; AI draft was clear and kept '60+' intact.,,
+FAR-01,style,minor,Replaced formal 'वयस्क' with everyday Hindi 'बड़ों का'.,,
+FAR-02,style,minor,Shortened formal 'भुगतान किया गया किराया' to plain 'दिया गया किराया'.,,
+FAR-03,fluency,minor,Fixed awkward Hindi date postposition '{date} पर' to '{date} को' and smoothed 'छुट्टियों में'.,,
+FAR-04,terminology,major,Fixed broken glossary phrase ('अतिरिक्त रात्रि शुल्क' failed checker) to 'रात का अतिरिक्त शुल्क'.,,
+LST-01,style,minor,Replaced formal 'वस्तु' with everyday Hindi 'सामान' and fixed gender agreement.,,
+LST-02,style,minor,Replaced formal 'वस्तु' with everyday Hindi 'सामान' and fixed gender agreement.,,
+LST-03,terminology,minor,Replaced 'जहाज' (ocean ship) with consistent river ferry wording 'फेरी'.,,
+TMT-01,none,none,No changes needed; AI draft was accurate and concise.,,
+TMT-02,style,minor,Replaced formal 'रवाना होगी' with everyday 'छूटेगी' for consistency with DLY-03.,,
+TMT-03,none,none,No changes needed; AI draft was natural and preserved 24-hour times.,,
+TMT-04,none,none,No changes needed; AI draft was accurate and matched glossary.,,
+SAF-01,style,minor,Replaced formal 'जलस्तर अधिक' with plain ghat Hindi 'नदी में पानी ज़्यादा'.,Jalrekha: Water in the river is high today. Wear a life jacket and stay seated in your seat while the ferry is moving.,yes
+SAF-02,accuracy,major,Strengthened soft 'चलना चाहिए' ('should walk') to mandatory 'पकड़ना ज़रूरी है' ('must hold') and replaced formal 'निःशुल्क/वयस्क' with 'मुफ़्त/बड़े'.,,
+SAF-03,none,none,No changes needed; AI draft was polite and clear.,,
+SAF-04,accuracy,minor,Changed passive 'बंद होना चाहिए' to direct imperative 'बंद कर दें' for safety instruction 'must switch off' and replaced formal 'संकेत' with 'इशारे'.,,
+SVC-01,terminology,major,Replaced untranslated English loanword 'ऑनबोर्ड' with clear Hindi 'फेरी में ही'.,,
+SVC-02,none,none,No changes needed; AI draft was clear and kept 'UPI' in Latin.,,
+SVC-03,fluency,minor,Changed awkward literal SMS reply 'उत्तर दें' to natural 'लिखकर भेजें' and smoothed opening phrase.,,
+SVC-04,style,minor,Replaced formal 'प्रतिदिन' with everyday Hindi 'रोज़'.,,
